@@ -1,0 +1,10 @@
+1. Cleaning cut the depression set from 3,208 to 2,378 posts, 
+but the non-depression set only from 5,160 to 5,117. It looks
+like repeated posts were much more common in the depression set. 
+
+2. Non-depression posts are longer (about 88 words and 469 characters, 
+vs 43 and 226). Removing URLs and duplicates shortens some posts and 
+lowers counts.
+
+3. Chosing to remove stop words as well can have a huge impact on both
+word and character count.
